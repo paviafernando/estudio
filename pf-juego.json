@@ -6,10 +6,26 @@
   "group": "Música",
   "order": 12,
   "desc": "Componé y grabá con 9 instrumentos, metrónomo, loops, escalera y pentagrama.",
-  "tags": ["🎹 9 instrumentos", "🎼 Pentagrama", "👑 Modo princesa"],
+  "tags": [
+    "🎹 9 instrumentos",
+    "🎼 Pentagrama",
+    "👑 Modo princesa",
+    "🌐 Español / English"
+  ],
   "url": "https://estudio-ruby.vercel.app",
-  "players": { "min": 1, "max": 1 },
+  "players": {
+    "min": 1,
+    "max": 1
+  },
   "tv": "/?hub={code}",
   "solo": "/",
-  "offline": "/"
+  "offline": "/",
+  "name_en": "Magic Studio",
+  "desc_en": "Compose and record with 9 instruments, metronome, loops, ladder and sheet music.",
+  "tags_en": [
+    "🎹 9 instruments",
+    "🎼 Sheet music",
+    "👑 Princess mode",
+    "🌐 Español / English"
+  ]
 }

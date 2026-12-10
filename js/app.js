@@ -508,7 +508,7 @@ function openStudio() {
   requestAnimationFrame(() => { roll.resize(); staff.resize(); renderPanel(); });
   if (isTouch() && !fsEl() && !standalone()) enterFS();
 }
-function goHub() { location.href = HUB_URL + '/?tv'; }
+function goHub() { location.href = window.PFL.u(HUB_URL + '/?tv'); }
 
 // ---------- pantalla completa ----------
 const fsEl = () => document.fullscreenElement || document.webkitFullscreenElement;
